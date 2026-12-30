@@ -1,0 +1,129 @@
+07:04:05 | Incident #1 DISPATCHED | Critical | caller Savi | Nangangood | AMB-101 (Basic Life Support) | hospital Lakeside Medical Centre
+07:04:12 | Incident #1 PICKED UP at Nangangood by AMB-101
+07:04:18 | Incident #1 COMPLETED | AMB-101 returned and is available again
+07:04:50 | Incident #2 DISPATCHED | Critical | caller Anu | Yelahanka | AMB-103 (Advanced Life Support) | hospital Northgate Hospital
+07:04:59 | Incident #2 PICKED UP at Yelahanka by AMB-103
+07:05:03 | Incident #2 COMPLETED | AMB-103 returned and is available again
+18:44:12 | Incident #1 DISPATCHED | Critical | caller Anu | Hebbal | AMB-201 (Air Ambulance) | hospital Northgate Hospital
+18:44:14 | Incident #1 PICKED UP at Hebbal by AMB-201
+18:44:18 | Incident #1 COMPLETED | AMB-201 returned and is available again
+18:44:41 | Incident #2 DISPATCHED | Critical | caller Ruchi | Whitefield | AMB-102 (Basic Life Support) | hospital Eastview Hospital
+18:44:48 | Incident #2 PICKED UP at Whitefield by AMB-102
+18:44:52 | Incident #2 COMPLETED | AMB-102 returned and is available again
+18:45:08 | Incident #3 DISPATCHED | Medium | caller Sneha Pillai | Jayanagar | AMB-101 (Basic Life Support) | hospital Lakeside Medical Centre
+18:45:08 | Incident #4 DISPATCHED | Medium | caller Vikram Shah | Malleshwaram | AMB-105 (Basic Life Support) | hospital City General Hospital
+18:45:08 | Incident #5 DISPATCHED | Medium | caller Anita Rao | Yelahanka | AMB-102 (Basic Life Support) | hospital Northgate Hospital
+18:45:08 | Incident #6 DISPATCHED | High | caller Vikram Shah | Electronic City | AMB-103 (Advanced Life Support) | hospital Lakeside Medical Centre
+18:45:08 | Incident #7 DISPATCHED | Critical | caller Vikram Shah | Indiranagar | AMB-201 (Air Ambulance) | hospital Lakeside Medical Centre
+18:45:10 | Incident #4 PICKED UP at Malleshwaram by AMB-105
+18:45:11 | Incident #7 PICKED UP at Indiranagar by AMB-201
+18:45:12 | Incident #6 PICKED UP at Electronic City by AMB-103
+18:45:13 | Incident #3 PICKED UP at Jayanagar by AMB-101
+18:45:14 | Incident #4 COMPLETED | AMB-105 returned and is available again
+18:45:15 | Incident #5 PICKED UP at Yelahanka by AMB-102
+18:45:15 | Incident #7 COMPLETED | AMB-201 returned and is available again
+18:45:18 | Incident #3 COMPLETED | AMB-101 returned and is available again
+18:45:18 | Incident #6 COMPLETED | AMB-103 returned and is available again
+18:45:19 | Incident #5 COMPLETED | AMB-102 returned and is available again
+18:46:07 | RESET: all ambulances available again
+18:46:14 | RESET: all ambulances available again
+18:46:14 | RESET: all ambulances available again
+18:46:14 | RESET: all ambulances available again
+18:46:15 | RESET: all ambulances available again
+18:46:31 | Incident #8 DISPATCHED | Critical | caller Farah Sheikh | Electronic City | AMB-201 (Air Ambulance) | hospital Lakeside Medical Centre
+18:46:31 | Incident #9 DISPATCHED | High | caller Vikram Shah | Electronic City | AMB-103 (Advanced Life Support) | hospital Lakeside Medical Centre
+18:46:31 | Incident #10 DISPATCHED | Medium | caller Vikram Shah | Jayanagar | AMB-101 (Basic Life Support) | hospital Lakeside Medical Centre
+18:46:31 | Incident #11 DISPATCHED | Low | caller Anita Rao | Yelahanka | AMB-102 (Basic Life Support) | hospital Northgate Hospital
+18:46:31 | Incident #12 DISPATCHED | Medium | caller Sneha Pillai | Malleshwaram | AMB-105 (Basic Life Support) | hospital City General Hospital
+18:46:33 | RESET: all ambulances available again
+11:17:32 | Incident #1 DISPATCHED | Low | caller Anu | Malleshwaram | AMB-105 (Basic Life Support) | hospital City General Hospital
+11:17:34 | Incident #1 PICKED UP at Malleshwaram by AMB-105
+11:17:38 | Incident #1 COMPLETED | AMB-105 returned and is available again
+11:20:35 | Incident #2 DISPATCHED | Critical | caller Anil | Indiranagar | AMB-105 (Basic Life Support) | hospital Lakeside Medical Centre
+11:20:39 | Incident #2 PICKED UP at Indiranagar by AMB-105
+11:20:44 | Incident #2 COMPLETED | AMB-105 returned and is available again
+11:27:56 | Incident #3 DISPATCHED | Low | caller jenny | Jayanagar | AMB-105 (Basic Life Support) | hospital Lakeside Medical Centre
+11:27:59 | Incident #3 PICKED UP at Jayanagar by AMB-105
+11:28:04 | Incident #3 COMPLETED | AMB-105 returned and is available again
+11:28:26 | Incident #4 DISPATCHED | Medium | caller Mohan Lal | Hebbal | AMB-102 (Basic Life Support) | hospital Northgate Hospital
+11:28:26 | Incident #5 DISPATCHED | High | caller Vikram Shah | Indiranagar | AMB-104 (Advanced Life Support) | hospital Lakeside Medical Centre
+11:28:26 | Incident #6 DISPATCHED | Medium | caller Anita Rao | Electronic City | AMB-105 (Basic Life Support) | hospital Lakeside Medical Centre
+11:28:26 | Incident #7 DISPATCHED | Critical | caller Farah Sheikh | Koramangala | AMB-201 (Air Ambulance) | hospital Lakeside Medical Centre
+11:28:26 | Incident #8 DISPATCHED | Medium | caller Sneha Pillai | Jayanagar | AMB-101 (Basic Life Support) | hospital Lakeside Medical Centre
+11:28:29 | Incident #4 PICKED UP at Hebbal by AMB-102
+11:28:30 | Incident #7 PICKED UP at Koramangala by AMB-201
+11:28:31 | Incident #6 PICKED UP at Electronic City by AMB-105
+11:28:31 | Incident #5 PICKED UP at Indiranagar by AMB-104
+11:28:31 | Incident #8 PICKED UP at Jayanagar by AMB-101
+11:28:33 | Incident #4 COMPLETED | AMB-102 returned and is available again
+11:28:34 | Incident #7 COMPLETED | AMB-201 returned and is available again
+11:28:36 | Incident #8 COMPLETED | AMB-101 returned and is available again
+11:28:37 | Incident #5 COMPLETED | AMB-104 returned and is available again
+11:28:37 | Incident #6 COMPLETED | AMB-105 returned and is available again
+11:45:03 | Incident #9 DISPATCHED | Low | caller GGTGT | Indiranagar | AMB-101 (Basic Life Support) | hospital Lakeside Medical Centre
+11:45:07 | Incident #9 PICKED UP at Indiranagar by AMB-101
+11:45:12 | Incident #9 COMPLETED | AMB-101 returned and is available again
+11:49:25 | Incident #10 DISPATCHED | Medium | caller SGGY | Koramangala | AMB-101 (Basic Life Support) | hospital Lakeside Medical Centre
+11:49:27 | Incident #10 PICKED UP at Koramangala by AMB-101
+11:49:31 | Incident #10 COMPLETED | AMB-101 returned and is available again
+11:51:42 | Incident #11 DISPATCHED | Medium | caller DAUU | Koramangala | AMB-101 (Basic Life Support) | hospital Lakeside Medical Centre
+11:51:44 | Incident #11 PICKED UP at Koramangala by AMB-101
+11:51:48 | Incident #11 COMPLETED | AMB-101 returned and is available again
+12:02:16 | Incident #1 DISPATCHED | Critical | caller jenn | Malleshwaram | AMB-201 (Air Ambulance) | hospital City General Hospital
+12:02:59 | Incident #1 PICKED UP at Malleshwaram by AMB-201
+12:03:03 | Incident #1 COMPLETED | AMB-201 returned and is available again
+12:17:41 | Incident #1 DISPATCHED | Critical | caller janya | Indiranagar | AMB-201 (Air Ambulance) | hospital Lakeside Medical Centre
+12:21:38 | Incident #2 DISPATCHED | Critical | caller jj | Indiranagar | AMB-104 (Advanced Life Support) | hospital Lakeside Medical Centre
+12:23:44 | Incident #1 PICKED UP at Indiranagar by AMB-201
+12:27:37 | Incident #2 PICKED UP at Indiranagar by AMB-104
+12:27:42 | Incident #1 COMPLETED | AMB-201 returned and is available again
+12:31:38 | Incident #2 COMPLETED | AMB-104 returned and is available again
+20:32:12 | Incident #1 DISPATCHED | Critical | caller gchh | Whitefield | AMB-201 (Air Ambulance) | hospital Eastview Hospital
+20:39:40 | Incident #1 PICKED UP at Whitefield by AMB-201
+20:42:12 | Incident #1 COMPLETED | AMB-201 returned and is available again
+20:58:26 | Incident #2 DISPATCHED | Critical | caller Anu | Whitefield | AMB-201 (Air Ambulance) | hospital Eastview Hospital
+20:58:49 | Incident #3 DISPATCHED | Critical | caller Suchi | Jayanagar | AMB-101 (Basic Life Support) | hospital Lakeside Medical Centre
+20:59:10 | Incident #4 DISPATCHED | Medium | caller Anil | Electronic City | AMB-105 (Basic Life Support) | hospital Lakeside Medical Centre
+20:59:35 | Incident #5 DISPATCHED | High | caller Rahul | Yelahanka | AMB-102 (Basic Life Support) | hospital Northgate Hospital
+21:03:25 | Incident #2 PICKED UP at Whitefield by AMB-201
+21:04:34 | Incident #5 PICKED UP at Yelahanka by AMB-102
+21:05:30 | Incident #3 PICKED UP at Jayanagar by AMB-101
+21:06:13 | Incident #4 PICKED UP at Electronic City by AMB-105
+21:07:13 | Incident #6 DISPATCHED | High | caller Ankita | Hebbal | AMB-104 (Advanced Life Support) | hospital Northgate Hospital
+21:08:26 | Incident #2 COMPLETED | AMB-201 returned and is available again
+21:08:49 | Incident #3 COMPLETED | AMB-101 returned and is available again
+21:09:10 | Incident #4 COMPLETED | AMB-105 returned and is available again
+21:09:35 | Incident #5 COMPLETED | AMB-102 returned and is available again
+21:14:41 | Incident #6 PICKED UP at Hebbal by AMB-104
+21:17:13 | Incident #6 COMPLETED | AMB-104 returned and is available again
+10:34:52 | Incident #1 DISPATCHED | Critical | caller Anu | Hebbal | AMB-201 (Air Ambulance) | hospital Northgate Hospital
+10:35:09 | Incident #2 DISPATCHED | Critical | caller Ravi | Indiranagar | AMB-104 (Advanced Life Support) | hospital Lakeside Medical Centre
+10:37:22 | Incident #1 PICKED UP at Hebbal by AMB-201
+10:38:15 | Incident #3 DISPATCHED | Critical | caller Akil | Malleshwaram | AMB-103 (Advanced Life Support) | hospital City General Hospital
+10:38:29 | Incident #4 DISPATCHED | Critical | caller Anmol | Yelahanka | AMB-102 (Basic Life Support) | hospital Northgate Hospital
+10:41:09 | Incident #2 PICKED UP at Indiranagar by AMB-104
+10:43:28 | Incident #4 PICKED UP at Yelahanka by AMB-102
+10:44:52 | Incident #1 COMPLETED | AMB-201 returned and is available again
+10:45:09 | Incident #2 COMPLETED | AMB-104 returned and is available again
+10:45:43 | Incident #3 PICKED UP at Malleshwaram by AMB-103
+10:48:16 | Incident #3 COMPLETED | AMB-103 returned and is available again
+10:48:29 | Incident #4 COMPLETED | AMB-102 returned and is available again
+10:50:05 | Incident #5 DISPATCHED | Critical | caller Sneha Pillai | Koramangala | AMB-201 (Air Ambulance) | hospital Lakeside Medical Centre
+10:50:05 | Incident #6 DISPATCHED | High | caller Vikram Shah | Jayanagar | AMB-104 (Advanced Life Support) | hospital Lakeside Medical Centre
+10:50:05 | Incident #7 DISPATCHED | High | caller Farah Sheikh | Jayanagar | AMB-103 (Advanced Life Support) | hospital Lakeside Medical Centre
+10:50:05 | Incident #8 DISPATCHED | Low | caller Farah Sheikh | Electronic City | AMB-101 (Basic Life Support) | hospital Lakeside Medical Centre
+10:50:05 | Incident #9 DISPATCHED | Critical | caller Vikram Shah | Whitefield | AMB-102 (Basic Life Support) | hospital Eastview Hospital
+10:53:38 | Incident #10 DISPATCHED | High | caller Reva | Yelahanka | AMB-105 (Basic Life Support) | hospital Northgate Hospital
+10:55:04 | Incident #6 PICKED UP at Jayanagar by AMB-104
+10:56:21 | Incident #8 PICKED UP at Electronic City by AMB-101
+10:57:24 | Incident #7 PICKED UP at Jayanagar by AMB-103
+10:57:33 | Incident #9 PICKED UP at Whitefield by AMB-102
+10:57:33 | Incident #5 PICKED UP at Koramangala by AMB-201
+11:00:05 | Incident #7 COMPLETED | AMB-103 returned and is available again
+11:00:05 | Incident #5 COMPLETED | AMB-201 returned and is available again
+11:00:05 | Incident #6 COMPLETED | AMB-104 returned and is available again
+11:00:05 | Incident #9 COMPLETED | AMB-102 returned and is available again
+11:00:05 | Incident #8 COMPLETED | AMB-101 returned and is available again
+15:55:32 | Incident #1 DISPATCHED | Critical | caller Anu | Electronic City | AMB-201 (Air Ambulance) | hospital Lakeside Medical Centre
+18:55:55 | Incident #1 PICKED UP at Electronic City by AMB-201
+15:30:06 | Incident #1 DISPATCHED | Critical | caller anu | Indiranagar | AMB-201 (Air Ambulance) | hospital Lakeside Medical Centre
